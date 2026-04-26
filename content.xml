@@ -1,0 +1,851 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>neo</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>202604261707404SYEBY</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>202604261707406GA8RJ</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Comunicar para cambiar el mundo: campaña digital sobre los ODS</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Situación de aprendizaje-Lengua castellana-3º ESO</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Joana González González</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Situación de aprendizaje basada en el desarrollo de la competencia comunicativa lingüística y digital del alumnado mediante la creación de una campaña de sensibilización sobre los Objetivos de Desarrollo Sostenible, incluyendo una infografía interactiva y un podcast.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>neo</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-rc1</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1777215923003</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mofvzffe-yi22ew6sb</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Descripción de la SdA</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descripción de la SdA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descripción de la SdA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Descripción de la SdA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mofvzffe-yi22ew6sb</odePageId>
+      <odeBlockId>20260412185142NUSVYB</odeBlockId>
+      <blockName>Descripción de la SdA</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mofvzffe-yi22ew6sb</odePageId>
+          <odeBlockId>20260412185142NUSVYB</odeBlockId>
+          <odeIdeviceId>20260412191816617WES</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p style="text-align: justify;"><strong>-Etapa educativa:&nbsp;</strong>3º ESO</p>
+<p style="text-align: justify;"><strong>-Áreas, materias y/o módulos implicados: </strong>Lengua Castellana y Literatura, Tecnología y Digitalización y Valores Éticos.</p>
+<p style="text-align: justify;"><strong>-Agrupamientos: </strong>Trabajo individual (búsqueda y análisis de información), trabajo en parejas (elaboración de guiones y contenidos), trabajo cooperativo en grupos heterogéneos (creación de productos finales) y gran grupo (puesta en común y exposición).</p>
+<p style="text-align: justify;"><strong>-Organización espacial:&nbsp;</strong>aula ordinaria, aula TIC y biblioteca del centro.<br></p>
+<p style="text-align: justify;">Se aplicarán los principios del <strong>Diseño Universal para el Aprendizaje (DUA)</strong>, ofreciendo múltiples formas de participación, representación y expresión.</p>
+<p style="text-align: justify;"><strong>-Temporalización: </strong>la situación de aprendizaje se desarrollará en un total de 8 sesiones de 55 minutos cada una.</p>
+<p style="text-align: justify;"><img src="{{context_path}}/content/resources/20260412191816617WES/mceclip0.png" width="535" height="194"></p>
+<p style="text-align: justify;"><strong>-Productos del alumnado: </strong>Infografía digital interactiva, Podcast y presentación oral. utilizando herramientas como Canva o Genially, que incluirá información relevante sobre la temática seleccionada.<br>Podcast, en el que se expondrán reflexiones, datos e información sobre el problema trabajado.<br></p>
+<p style="text-align: justify;"><strong>-Herramientas tecnológicas alumnado: </strong>Canva / Genially (creación de infografías), Audacity (grabación y edición de podcast) y TEAMS.</p>
+<p style="text-align: justify;"><strong>-Herramientas tecnológicas docentes: </strong>TEAMS, YouTube y banco de recursos del INTEF.<br></p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260412191816617WES","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\"><strong>-Etapa educativa: </strong>3º ESO</p>\n<p style=\"text-align: justify;\"><strong>-Áreas, materias y/o módulos implicados: </strong>Lengua Castellana y Literatura, Tecnología y Digitalización y Valores Éticos.</p>\n<p style=\"text-align: justify;\"><strong>-Agrupamientos: </strong>Trabajo individual (búsqueda y análisis de información), trabajo en parejas (elaboración de guiones y contenidos), trabajo cooperativo en grupos heterogéneos (creación de productos finales) y gran grupo (puesta en común y exposición).</p>\n<p style=\"text-align: justify;\"><strong>-Organización espacial: </strong>aula ordinaria, aula TIC y biblioteca del centro.<br /></p>\n<p style=\"text-align: justify;\">Se aplicarán los principios del <strong>Diseño Universal para el Aprendizaje (DUA)</strong>, ofreciendo múltiples formas de participación, representación y expresión.</p>\n<p style=\"text-align: justify;\"><strong>-Temporalización: </strong>la situación de aprendizaje se desarrollará en un total de 8 sesiones de 55 minutos cada una.</p>\n<p style=\"text-align: justify;\"><img src=\"{{context_path}}/content/resources/20260412191816617WES/mceclip0.png\" width=\"535\" height=\"194\" /></p>\n<p style=\"text-align: justify;\"><strong>-Productos del alumnado: </strong>Infografía digital interactiva, Podcast y presentación oral. utilizando herramientas como Canva o Genially, que incluirá información relevante sobre la temática seleccionada.<br />Podcast, en el que se expondrán reflexiones, datos e información sobre el problema trabajado.<br /></p>\n<p style=\"text-align: justify;\"><strong>-Herramientas tecnológicas alumnado: </strong>Canva / Genially (creación de infografías), Audacity (grabación y edición de podcast) y TEAMS.</p>\n<p style=\"text-align: justify;\"><strong>-Herramientas tecnológicas docentes: </strong>TEAMS, YouTube y banco de recursos del INTEF.<br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mofvzfff-pnoj8tgw2</odePageId>
+  <odeParentPageId>page-mofvzffe-yi22ew6sb</odeParentPageId>
+  <pageName>Intención educativa</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Intención educativa</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Intención educativa</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mofvzfff-pnoj8tgw2</odePageId>
+      <odeBlockId>20260412185142JCQOQM</odeBlockId>
+      <blockName>Intención educativa</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mofvzfff-pnoj8tgw2</odePageId>
+          <odeBlockId>20260412185142JCQOQM</odeBlockId>
+          <odeIdeviceId>2026041219544218893T</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p style="text-align: justify;">Esta situación de aprendizaje tiene por objetivo desarrollar en el alumnado competencias clave como la comunicación lingüística, la competencia digital y la competencia social y cívica.</p>
+<p style="text-align: justify;">Se pretende que el alumnado sea capaz de analizar críticamente la información, comprender problemáticas actuales y comunicar mensajes con intención social a través de distintos formatos digitales.</p>
+<p style="text-align: justify;">El impacto esperado es que el alumnado adquiera un papel activo en su proceso de aprendizaje, desarrollando habilidades de pensamiento crítico, trabajo cooperativo y compromiso con su entorno.</p>
+<p>&nbsp;<strong>-Relación con los ODS:</strong></p>
+<ul>
+<li>ODS 4: Educación de calidad</li>
+<li>ODS 10: Reducción de desigualdades</li>
+<li>ODS 13: Acción por el clima<br></li>
+</ul>
+<p><strong>-Retos del Siglo XXI:</strong></p>
+<ul>
+<li>Desarrollo de una ciudadanía crítica y responsable.</li>
+<li>Uso ético y seguro de la tecnología</li>
+<li>Participación activa en la sociedad.</li>
+</ul><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"2026041219544218893T","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Esta situación de aprendizaje tiene por objetivo desarrollar en el alumnado competencias clave como la comunicación lingüística, la competencia digital y la competencia social y cívica.</p>\n<p style=\"text-align: justify;\">Se pretende que el alumnado sea capaz de analizar críticamente la información, comprender problemáticas actuales y comunicar mensajes con intención social a través de distintos formatos digitales.</p>\n<p style=\"text-align: justify;\">El impacto esperado es que el alumnado adquiera un papel activo en su proceso de aprendizaje, desarrollando habilidades de pensamiento crítico, trabajo cooperativo y compromiso con su entorno.</p>\n<p> <strong>-Relación con los ODS:</strong></p>\n<ul>\n<li>ODS 4: Educación de calidad</li>\n<li>ODS 10: Reducción de desigualdades</li>\n<li>ODS 13: Acción por el clima<br /></li>\n</ul>\n<p><strong>-Retos del Siglo XXI:</strong></p>\n<ul>\n<li>Desarrollo de una ciudadanía crítica y responsable.</li>\n<li>Uso ético y seguro de la tecnología</li>\n<li>Participación activa en la sociedad.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mofvzfff-6bhksy4f2</odePageId>
+  <odeParentPageId>page-mofvzffe-yi22ew6sb</odeParentPageId>
+  <pageName>Elementos curriculares</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Elementos curriculares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Elementos curriculares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Elementos curriculares</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mofvzfff-6bhksy4f2</odePageId>
+      <odeBlockId>block-1776797200220-8zy2eexdy</odeBlockId>
+      <blockName>Elementos curriculares</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mofvzfff-6bhksy4f2</odePageId>
+          <odeBlockId>block-1776797200220-8zy2eexdy</odeBlockId>
+          <odeIdeviceId>idevice-1776797200218-i6jzzmr8q</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;"><strong>-Competencias clave:</strong></p>
+<ul style="text-align: justify;">
+<li>Competencia en comunicación lingüística (CCL1, CCL2, CCL3,CCL5)</li>
+<li>Competencia digital (CD1, CD2, CD3, CD4, CD5)</li>
+<li>Competencia personal, social y de aprender a aprender (CPSAA2, CPSAA3, CPSAA4, CPSAA5)</li>
+<li>Competencia ciudadana (CC1, CC2, CC3, CC4)</li>
+</ul>
+<p style="text-align: justify;"><strong>-Competencias espcíficas:</strong></p>
+<ul style="text-align: justify;">
+<li><strong>Competencia específica 2:</strong> Comprender e interpretar textos orales y multimodales recogiendo el sentido general y la información más relevante, identificando el punto de vista y la intención del emisor y valorando su fiabilidad, su forma y su contenido, para construir conocimiento, formarse opinión y ensanchar las posibilidades de disfrute y ocio. <strong>Criterios de evaluación: </strong>2.1. Comprender el sentido global, la estructura, la información más relevante en función de las necesidades comunicativas y la intención del emisor en textos orales y multimodales sencillos de diferentes ámbitos, analizando la interacción entre los diferentes códigos / 2.2. Valorar la forma y el contenido de textos orales y multimodales sencillos, evaluando su calidad, fiabilidad e y la idoneidad del canal utilizado, así como la eficacia de los procedimientos comunicativos empleados. <strong>Descriptores operativos:</strong> CCL2, CP2, STEM1, CD2, CD3, CPSAA4, CC3.<br />Competencia específica 3: Producir textos orales y multimodales con fluidez, coherencia, cohesión y registro adecuado, atendiendo a las convenciones propias de los diferentes géneros discursivos, y participar en interacciones orales con actitud cooperativa y respetuosa, tanto para construir conocimiento y establecer vínculos personales como para intervenir de manera activa e informada en diferentes contextos sociales. Criterios de evaluación: 3.1. Realizar narraciones y exposiciones orales sencillas con diferente grado de planificación sobre temas de interés educativo ajustándose a las convenciones propias de los diversos géneros discursivos, con fluidez, coherencia, cohesión y el registro adecuado, en diferentes soportes y utilizando de manera eficaz recursos verbales y no verbales. / 3.2. Participar de manera activa y adecuada en interacciones orales informales, en el trabajo en equipo y en situaciones orales formales de carácter dialogado, con actitudes de escucha activa y estrategias de cooperación conversacional y cortesía lingüística. Descriptores operativos: CCL1, CCL3, CCL5, CP2, STEM1, CD2, CD3, CC2, CE1.</li>
+<li><strong>Competencia específica 5:</strong> Producir textos escritos y multimodales coherentes, cohesionados, adecuados y correctos atendiendo a las convenciones propias del género discursivo elegido, para construir conocimiento y dar respuesta de manera informada, eficaz y creativa a demandas comunicativas concretas. <strong>Criterios de evaluación:</strong> 5.1. Planificar la redacción de textos escritos y multimodales sencillos, atendiendo a la situación comunicativa, a la persona destinataria, al propósito y al canal; redactar borradores y revisarlos con ayuda del diálogo entre iguales e instrumentos de consulta, y presentar un texto final coherente, cohesionado y con el registro adecuado. / 5.2. Incorporar procedimientos básicos para enriquecer los textos, atendiendo a aspectos discursivos, lingüísticos y de estilo, con precisión léxica y corrección ortográfica y gramatical. <strong>Descriptores operativos:</strong> CCL1, CCL3, CCL5, STEM1, CD2, CD3, CPSAA5, CC2.</li>
+<li><strong>Competencia específica 6: </strong>Seleccionar y contrastar información procedente de diferentes fuentes de manera progresivamente autónoma, evaluando su fiabilidad y pertinencia en función de los objetivos de lectura y evitando los riesgos de manipulación y desinformación, e integrarla y transformarla en conocimiento para comunicarla, adoptando un punto de vista crítico y personal a la par que respetuoso con la propiedad intelectual. <strong>Criterios de evaluación: </strong>6.1. Localizar, seleccionar y contrastar de manera progresivamente autónoma información procedente de diferentes fuentes, calibrando su fiabilidad y pertinencia en función de los objetivos de lectura; organizarla e integrarla en esquemas propios, y reelaborarla y comunicarla de manera creativa adoptando un punto de vista crítico y respetando los principios de propiedad intelectual. / 6.2. Elaborar trabajos de investigación de manera progresivamente autónoma en diferentes soportes sobre diferentes temas de interés académico, personal o social a partir de la información seleccionada. / 6.3 Adoptar hábitos de uso crítico, seguro, sostenible y saludable de las tecnologías digitales en relación a la búsqueda y la comunicación de la información. <strong>Descriptores operativos: </strong> CCL3, CD1, CD2, CD3, CD4, CPSAA4, CC2, CE3.</li>
+<li><strong>Competencia específica 10: </strong>Poner las propias prácticas comunicativas al servicio de la convivencia democrática, la resolución dialogada de los conflictos y la igualdad de derechos de todas las personas, utilizando un lenguaje no discriminatorio y desterrando los abusos de poder a través de la palabra para favorecer un uso no solo eficaz sino también ético y democrático del lenguaje. <strong>Criterios de evaluación: </strong>10.1. Identificar y desterrar los usos discriminatorios de la lengua, los abusos de poder a través de la palabra y los usos manipuladores del lenguaje a partir de la reflexión y el análisis de los elementos lingüísticos, textuales y discursivos utilizados, así como de los elementos no verbales que rigen la comunicación entre las personas. / 10.2. Utilizar estrategias para la resolución dialogada de los conflictos y la búsqueda de consensos tanto en el ámbito personal como educativo y social. <strong>Descriptores operativos:</strong> CCL1,CCL5, CP3, CD3, CPSAA3, CC1, CC2, CC3.</li>
+</ul>
+<p style="text-align: justify;"><strong>-Saberes básicos:</strong></p>
+<p style="text-align: justify;"><strong>Bloque A. Las lenguas y sus hablantes</strong><br />-Exploración y cuestionamiento de prejuicios y estereotipos lingüísticos.</p>
+<p style="text-align: justify;">-Indagación en torno a los derechos lingüísticos, adoptando una actitud de respeto y valoración de la riqueza cultural, lingüística y dialectal, con especial atención a la lengua asturiana.</p>
+<p style="text-align: justify;"><strong>Bloque B. Comunicación. Estrategias de producción, comprensión de textos orales, escritos y multimodales.</strong></p>
+<p style="text-align: justify;">-<span style="text-decoration: underline;">Componentes del hecho comunicativo</span>: propósito comunicativo, canal, intención del emisor y elementos no verbales.</p>
+<p style="text-align: justify;">-<span style="text-decoration: underline;">Géneros discursivos</span>:</p>
+<p style="text-align: justify;">--Secuencias textuales básicas, con especial atención a las expositivas.<br />--Propiedades textuales: coherencia, cohesión y adecuación.<br />--Géneros discursivos propios del ámbito social: redes sociales y medios de comunicación.<br />--Etiqueta digital y riesgos de desinformación, manipulación y vulneración de la privacidad.</p>
+<p style="text-align: justify;">-<span style="text-decoration: underline;">Procesos</span>:</p>
+<p style="text-align: justify;">--Interacción oral y escrita en diferentes contextos, fomentando la cooperación y la cortesía lingüística.<br />--Comprensión oral y multimodal: identificación del sentido global, la intención del emisor y valoración crítica del contenido.<br />--Producción oral formal: planificación, búsqueda de información, textualización y revisión.<br />--Comprensión lectora: interpretación del sentido global e identificación de la intención comunicativa.<br />--Producción escrita: planificación, redacción, revisión y edición de textos en diferentes soportes.<br />--Alfabetización informacional: búsqueda, selección, análisis y comunicación de la información mediante herramientas digitales.</p>
+<p style="text-align: justify;"><strong>Bloque D. Reflexión sobre la lengua.</strong></p>
+<p style="text-align: justify;">-Uso de recursos lingüísticos para adecuar el discurso a la situación comunicativa.<br />-Mecanismos de cohesión textual.<br />-Corrección lingüística y revisión ortográfica y gramatical de los textos.<br />-Uso de herramientas de consulta (diccionarios, correctores, etc.).</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776797200218-i6jzzmr8q","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\"><strong>-Competencias clave:</strong></p>\n<ul style=\"text-align: justify;\">\n<li>Competencia en comunicación lingüística (CCL1, CCL2, CCL3,CCL5)</li>\n<li>Competencia digital (CD1, CD2, CD3, CD4, CD5)</li>\n<li>Competencia personal, social y de aprender a aprender (CPSAA2, CPSAA3, CPSAA4, CPSAA5)</li>\n<li>Competencia ciudadana (CC1, CC2, CC3, CC4)</li>\n</ul>\n<p style=\"text-align: justify;\"><strong>-Competencias espcíficas:</strong></p>\n<ul style=\"text-align: justify;\">\n<li><strong>Competencia específica 2:</strong> Comprender e interpretar textos orales y multimodales recogiendo el sentido general y la información más relevante, identificando el punto de vista y la intención del emisor y valorando su fiabilidad, su forma y su contenido, para construir conocimiento, formarse opinión y ensanchar las posibilidades de disfrute y ocio. <strong>Criterios de evaluación: </strong>2.1. Comprender el sentido global, la estructura, la información más relevante en función de las necesidades comunicativas y la intención del emisor en textos orales y multimodales sencillos de diferentes ámbitos, analizando la interacción entre los diferentes códigos / 2.2. Valorar la forma y el contenido de textos orales y multimodales sencillos, evaluando su calidad, fiabilidad e y la idoneidad del canal utilizado, así como la eficacia de los procedimientos comunicativos empleados. <strong>Descriptores operativos:</strong> CCL2, CP2, STEM1, CD2, CD3, CPSAA4, CC3.<br />Competencia específica 3: Producir textos orales y multimodales con fluidez, coherencia, cohesión y registro adecuado, atendiendo a las convenciones propias de los diferentes géneros discursivos, y participar en interacciones orales con actitud cooperativa y respetuosa, tanto para construir conocimiento y establecer vínculos personales como para intervenir de manera activa e informada en diferentes contextos sociales. Criterios de evaluación: 3.1. Realizar narraciones y exposiciones orales sencillas con diferente grado de planificación sobre temas de interés educativo ajustándose a las convenciones propias de los diversos géneros discursivos, con fluidez, coherencia, cohesión y el registro adecuado, en diferentes soportes y utilizando de manera eficaz recursos verbales y no verbales. / 3.2. Participar de manera activa y adecuada en interacciones orales informales, en el trabajo en equipo y en situaciones orales formales de carácter dialogado, con actitudes de escucha activa y estrategias de cooperación conversacional y cortesía lingüística. Descriptores operativos: CCL1, CCL3, CCL5, CP2, STEM1, CD2, CD3, CC2, CE1.</li>\n<li><strong>Competencia específica 5:</strong> Producir textos escritos y multimodales coherentes, cohesionados, adecuados y correctos atendiendo a las convenciones propias del género discursivo elegido, para construir conocimiento y dar respuesta de manera informada, eficaz y creativa a demandas comunicativas concretas. <strong>Criterios de evaluación:</strong> 5.1. Planificar la redacción de textos escritos y multimodales sencillos, atendiendo a la situación comunicativa, a la persona destinataria, al propósito y al canal; redactar borradores y revisarlos con ayuda del diálogo entre iguales e instrumentos de consulta, y presentar un texto final coherente, cohesionado y con el registro adecuado. / 5.2. Incorporar procedimientos básicos para enriquecer los textos, atendiendo a aspectos discursivos, lingüísticos y de estilo, con precisión léxica y corrección ortográfica y gramatical. <strong>Descriptores operativos:</strong> CCL1, CCL3, CCL5, STEM1, CD2, CD3, CPSAA5, CC2.</li>\n<li><strong>Competencia específica 6: </strong>Seleccionar y contrastar información procedente de diferentes fuentes de manera progresivamente autónoma, evaluando su fiabilidad y pertinencia en función de los objetivos de lectura y evitando los riesgos de manipulación y desinformación, e integrarla y transformarla en conocimiento para comunicarla, adoptando un punto de vista crítico y personal a la par que respetuoso con la propiedad intelectual. <strong>Criterios de evaluación: </strong>6.1. Localizar, seleccionar y contrastar de manera progresivamente autónoma información procedente de diferentes fuentes, calibrando su fiabilidad y pertinencia en función de los objetivos de lectura; organizarla e integrarla en esquemas propios, y reelaborarla y comunicarla de manera creativa adoptando un punto de vista crítico y respetando los principios de propiedad intelectual. / 6.2. Elaborar trabajos de investigación de manera progresivamente autónoma en diferentes soportes sobre diferentes temas de interés académico, personal o social a partir de la información seleccionada. / 6.3 Adoptar hábitos de uso crítico, seguro, sostenible y saludable de las tecnologías digitales en relación a la búsqueda y la comunicación de la información. <strong>Descriptores operativos: </strong> CCL3, CD1, CD2, CD3, CD4, CPSAA4, CC2, CE3.</li>\n<li><strong>Competencia específica 10: </strong>Poner las propias prácticas comunicativas al servicio de la convivencia democrática, la resolución dialogada de los conflictos y la igualdad de derechos de todas las personas, utilizando un lenguaje no discriminatorio y desterrando los abusos de poder a través de la palabra para favorecer un uso no solo eficaz sino también ético y democrático del lenguaje. <strong>Criterios de evaluación: </strong>10.1. Identificar y desterrar los usos discriminatorios de la lengua, los abusos de poder a través de la palabra y los usos manipuladores del lenguaje a partir de la reflexión y el análisis de los elementos lingüísticos, textuales y discursivos utilizados, así como de los elementos no verbales que rigen la comunicación entre las personas. / 10.2. Utilizar estrategias para la resolución dialogada de los conflictos y la búsqueda de consensos tanto en el ámbito personal como educativo y social. <strong>Descriptores operativos:</strong> CCL1,CCL5, CP3, CD3, CPSAA3, CC1, CC2, CC3.</li>\n</ul>\n<p style=\"text-align: justify;\"><strong>-Saberes básicos:</strong></p>\n<p style=\"text-align: justify;\"><strong>Bloque A. Las lenguas y sus hablantes</strong><br />-Exploración y cuestionamiento de prejuicios y estereotipos lingüísticos.</p>\n<p style=\"text-align: justify;\">-Indagación en torno a los derechos lingüísticos, adoptando una actitud de respeto y valoración de la riqueza cultural, lingüística y dialectal, con especial atención a la lengua asturiana.</p>\n<p style=\"text-align: justify;\"><strong>Bloque B. Comunicación. Estrategias de producción, comprensión de textos orales, escritos y multimodales.</strong></p>\n<p style=\"text-align: justify;\">-<span style=\"text-decoration: underline;\">Componentes del hecho comunicativo</span>: propósito comunicativo, canal, intención del emisor y elementos no verbales.</p>\n<p style=\"text-align: justify;\">-<span style=\"text-decoration: underline;\">Géneros discursivos</span>:</p>\n<p style=\"text-align: justify;\">--Secuencias textuales básicas, con especial atención a las expositivas.<br />--Propiedades textuales: coherencia, cohesión y adecuación.<br />--Géneros discursivos propios del ámbito social: redes sociales y medios de comunicación.<br />--Etiqueta digital y riesgos de desinformación, manipulación y vulneración de la privacidad.</p>\n<p style=\"text-align: justify;\">-<span style=\"text-decoration: underline;\">Procesos</span>:</p>\n<p style=\"text-align: justify;\">--Interacción oral y escrita en diferentes contextos, fomentando la cooperación y la cortesía lingüística.<br />--Comprensión oral y multimodal: identificación del sentido global, la intención del emisor y valoración crítica del contenido.<br />--Producción oral formal: planificación, búsqueda de información, textualización y revisión.<br />--Comprensión lectora: interpretación del sentido global e identificación de la intención comunicativa.<br />--Producción escrita: planificación, redacción, revisión y edición de textos en diferentes soportes.<br />--Alfabetización informacional: búsqueda, selección, análisis y comunicación de la información mediante herramientas digitales.</p>\n<p style=\"text-align: justify;\"><strong>Bloque D. Reflexión sobre la lengua.</strong></p>\n<p style=\"text-align: justify;\">-Uso de recursos lingüísticos para adecuar el discurso a la situación comunicativa.<br />-Mecanismos de cohesión textual.<br />-Corrección lingüística y revisión ortográfica y gramatical de los textos.<br />-Uso de herramientas de consulta (diccionarios, correctores, etc.).</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mofvzffg-h4pz2zaq2</odePageId>
+  <odeParentPageId>page-mofvzffe-yi22ew6sb</odeParentPageId>
+  <pageName>Metodologías activas</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metodologías activas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metodologías activas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Metodologías activas</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mofvzffg-h4pz2zaq2</odePageId>
+      <odeBlockId>block-1776796922289-qk9mud4i4</odeBlockId>
+      <blockName>Metodologías activas</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mofvzffg-h4pz2zaq2</odePageId>
+          <odeBlockId>block-1776796922289-qk9mud4i4</odeBlockId>
+          <odeIdeviceId>idevice-1776796922286-ra1xfg8tp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <ul>
+<li style="text-align: justify;"><strong>Aprendizaje basado en proyectos (ABP): </strong>El alumnado desarrollará un proyecto final consistente en la creación de una campaña digital sobre los ODS, lo que implica investigar, analizar información y elaborar productos finales significativos.</li>
+<li style="text-align: justify;"><strong>Aprendizaje cooperativo: </strong>Se fomentará el trabajo en grupo mediante la organización en equipos heterogéneos, favoreciendo la colaboración, la responsabilidad compartida y el desarrollo de habilidades sociales.</li>
+<li style="text-align: justify;"><strong>Aprendizaje basado en retos:</strong> El alumnado utilizará herramientas digitales para la búsqueda de información y la creación de productos como la infografía y el podcast, promoviendo la competencia digital.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776796922286-ra1xfg8tp","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ul>\n<li style=\"text-align: justify;\"><strong>Aprendizaje basado en proyectos (ABP): </strong>El alumnado desarrollará un proyecto final consistente en la creación de una campaña digital sobre los ODS, lo que implica investigar, analizar información y elaborar productos finales significativos.</li>\n<li style=\"text-align: justify;\"><strong>Aprendizaje cooperativo: </strong>Se fomentará el trabajo en grupo mediante la organización en equipos heterogéneos, favoreciendo la colaboración, la responsabilidad compartida y el desarrollo de habilidades sociales.</li>\n<li style=\"text-align: justify;\"><strong>Aprendizaje basado en retos:</strong> El alumnado utilizará herramientas digitales para la búsqueda de información y la creación de productos como la infografía y el podcast, promoviendo la competencia digital.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mofvzffg-mu34u2x34</odePageId>
+  <odeParentPageId>page-mofvzffe-yi22ew6sb</odeParentPageId>
+  <pageName>Vinculación con los proyectos y programas del centro</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Vinculación con los proyectos y programas del centro</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Vinculación con los proyectos y programas del centro</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mofvzffg-mu34u2x34</odePageId>
+      <odeBlockId>block-1776797825634-dkn6ke4s9</odeBlockId>
+      <blockName>Vinculación con los proyectos y programas del centro</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mofvzffg-mu34u2x34</odePageId>
+          <odeBlockId>block-1776797825634-dkn6ke4s9</odeBlockId>
+          <odeIdeviceId>idevice-1776797825633-2rgodcklp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <ul>
+<li style="text-align: justify;"><strong>Plan de atención a la diversidad: </strong>Se aplican principios del DUA, ofreciendo distintas formas de acceso, participación y expresión para atender a la diversidad del alumnado.</li>
+<li style="text-align: justify;"><strong>Plan de lectura y escritura: </strong>Se trabaja la comprensión y producción de textos en distintos formatos, así como la búsqueda y tratamiento de la información.</li>
+<li style="text-align: justify;"><strong>Plan digital:</strong> Se fomenta el uso responsable y creativo de las tecnologías digitales en la elaboración de los productos.</li>
+<li style="text-align: justify;"><strong>Plan de convivencia: </strong>Se promueve el respeto, la cooperación y la resolución pacífica de conflictos mediante el trabajo en grupo.</li>
+<li style="text-align: justify;"><strong>Plan de coeducación: </strong>Se promueve el uso del lenguaje inclusivo y no exista, así como la participación equitativa del alumnadol.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776797825633-2rgodcklp","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ul>\n<li style=\"text-align: justify;\"><strong>Plan de atención a la diversidad: </strong>Se aplican principios del DUA, ofreciendo distintas formas de acceso, participación y expresión para atender a la diversidad del alumnado.</li>\n<li style=\"text-align: justify;\"><strong>Plan de lectura y escritura: </strong>Se trabaja la comprensión y producción de textos en distintos formatos, así como la búsqueda y tratamiento de la información.</li>\n<li style=\"text-align: justify;\"><strong>Plan digital:</strong> Se fomenta el uso responsable y creativo de las tecnologías digitales en la elaboración de los productos.</li>\n<li style=\"text-align: justify;\"><strong>Plan de convivencia: </strong>Se promueve el respeto, la cooperación y la resolución pacífica de conflictos mediante el trabajo en grupo.</li>\n<li style=\"text-align: justify;\"><strong>Plan de coeducación: </strong>Se promueve el uso del lenguaje inclusivo y no exista, así como la participación equitativa del alumnadol.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mofvzffg-loh1julc3</odePageId>
+  <odeParentPageId>page-mofvzffe-yi22ew6sb</odeParentPageId>
+  <pageName>Actividades complementarias y extraescolares</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades complementarias y extraescolares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades complementarias y extraescolares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mofvzffg-loh1julc3</odePageId>
+      <odeBlockId>block-1776797970049-1wusmjefx</odeBlockId>
+      <blockName>Actividades complememtarias y extraescolares</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mofvzffg-loh1julc3</odePageId>
+          <odeBlockId>block-1776797970049-1wusmjefx</odeBlockId>
+          <odeIdeviceId>idevice-1776797970047-djtw89a20</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <ul>
+<li style="text-align: justify;"><strong>Difusión de los productos finales en espacios comunes del centro educativo (pasillos, biblioteca, web del centro, instagram)</strong><br /></li>
+<li style="text-align: justify;"><strong>Charlas de profesionales y visitas a asociaciones que trabajan en ámbitos relacionados con la sostenibilidad, la igualdad y la inclusión (Asociación Cuentayá-Tertulia feminista Les Comadres-Green Gijón-COCEMFE-Ayuda en Acción)</strong></li>
+<li style="text-align: justify;"><strong>Participación en campañas o efemérides: Día del medio ambiente, Día de la paz, Día de la mujer. </strong></li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776797970047-djtw89a20","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ul>\n<li style=\"text-align: justify;\"><strong>Difusión de los productos finales en espacios comunes del centro educativo (pasillos, biblioteca, web del centro, instagram)</strong><br /></li>\n<li style=\"text-align: justify;\"><strong>Charlas de profesionales y visitas a asociaciones que trabajan en ámbitos relacionados con la sostenibilidad, la igualdad y la inclusión (Asociación Cuentayá-Tertulia feminista Les Comadres-Green Gijón-COCEMFE-Ayuda en Acción)</strong></li>\n<li style=\"text-align: justify;\"><strong>Participación en campañas o efemérides: Día del medio ambiente, Día de la paz, Día de la mujer. </strong></li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mofvzffg-ko2nyea2k</odePageId>
+  <odeParentPageId>page-mofvzffe-yi22ew6sb</odeParentPageId>
+  <pageName>Atribución y descarga</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Atribución y descarga</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Atribución y descarga</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mofvzffg-ko2nyea2k</odePageId>
+      <odeBlockId>block-1776798815928-79e1xaqme</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mofvzffg-ko2nyea2k</odePageId>
+          <odeBlockId>block-1776798815928-79e1xaqme</odeBlockId>
+          <odeIdeviceId>idevice-1776798815927-ywfgusihs</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recuro</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">Comunicar para cambiar el mundo: campaña digital sobre los ODS</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">Situación de aprendizaje basada en el desarrollo de la competencia comunicativa lingüística y digital del alumnado mediante la creación de una campaña de sensibilización sobre los Objetivos de Desarrollo Sostenible, incluyendo una infografía interactiva y un podcast.</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Joana González González</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked">&nbsp; CC BY-SA 4.0</td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
